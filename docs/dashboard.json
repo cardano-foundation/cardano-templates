@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-07-27T13:05:03Z",
+  "lastUpdated": "2026-12-19T02:27:38Z",
   "testSummary": {
-    "total": 100,
-    "passed": 100,
+    "total": 0,
+    "passed": 0,
     "failed": 0,
     "skipped": 0,
-    "successRate": 1.00
+    "successRate": 0
   },
   "frameworks": [
     {
@@ -91,255 +91,7 @@
       "kind": "offchain"
     }
   ],
-  "useCases": [
-    {
-      "name": "anonymous-data",
-      "aiken": "passed",
-      "scalus": "not-implemented",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "not-implemented",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "not-implemented",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "not-implemented",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "not-implemented"
-    },
-    {
-      "name": "atomic-transaction",
-      "aiken": "passed",
-      "scalus": "not-implemented",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "not-implemented",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "not-implemented",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "not-implemented",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "not-implemented"
-    },
-    {
-      "name": "auction",
-      "aiken": "passed",
-      "scalus": "passed",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "passed",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "passed",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "passed",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "passed"
-    },
-    {
-      "name": "bet",
-      "aiken": "passed",
-      "scalus": "not-implemented",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "not-implemented",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "not-implemented",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "not-implemented",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "not-implemented"
-    },
-    {
-      "name": "crowdfund",
-      "aiken": "passed",
-      "scalus": "not-implemented",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "not-implemented",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "not-implemented",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "not-implemented",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "not-implemented"
-    },
-    {
-      "name": "decentralized-identity",
-      "aiken": "passed",
-      "scalus": "not-implemented",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "not-implemented",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "not-implemented",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "not-implemented",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "not-implemented"
-    },
-    {
-      "name": "escrow",
-      "aiken": "passed",
-      "scalus": "not-implemented",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "not-implemented",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "not-implemented",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "not-implemented",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "not-implemented"
-    },
-    {
-      "name": "factory",
-      "aiken": "passed",
-      "scalus": "not-implemented",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "not-implemented",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "not-implemented",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "not-implemented",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "not-implemented"
-    },
-    {
-      "name": "htlc",
-      "aiken": "passed",
-      "scalus": "not-implemented",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "not-implemented",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "not-implemented",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "not-implemented",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "not-implemented"
-    },
-    {
-      "name": "lottery",
-      "aiken": "passed",
-      "scalus": "not-implemented",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "not-implemented",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "not-implemented",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "not-implemented",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "not-implemented"
-    },
-    {
-      "name": "payment-splitter",
-      "aiken": "passed",
-      "scalus": "not-implemented",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "not-implemented",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "not-implemented",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "not-implemented",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "not-implemented"
-    },
-    {
-      "name": "pricebet",
-      "aiken": "passed",
-      "scalus": "not-implemented",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "not-implemented",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "not-implemented",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "not-implemented",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "not-implemented"
-    },
-    {
-      "name": "simple-transfer",
-      "aiken": "passed",
-      "scalus": "not-implemented",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "not-implemented",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "not-implemented",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "not-implemented",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "not-implemented"
-    },
-    {
-      "name": "simple-wallet",
-      "aiken": "passed",
-      "scalus": "not-implemented",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "not-implemented",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "not-implemented",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "not-implemented",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "not-implemented"
-    },
-    {
-      "name": "storage",
-      "aiken": "passed",
-      "scalus": "not-implemented",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "not-implemented",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "not-implemented",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "not-implemented",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "not-implemented"
-    },
-    {
-      "name": "token-transfer",
-      "aiken": "passed",
-      "scalus": "not-implemented",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "not-implemented",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "not-implemented",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "not-implemented",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "not-implemented"
-    },
-    {
-      "name": "upgradable-proxy",
-      "aiken": "passed",
-      "scalus": "not-implemented",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "not-implemented",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "not-implemented",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "not-implemented",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "not-implemented"
-    },
-    {
-      "name": "vault",
-      "aiken": "passed",
-      "scalus": "not-implemented",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "not-implemented",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "not-implemented",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "not-implemented",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "not-implemented"
-    },
-    {
-      "name": "vesting",
-      "aiken": "passed",
-      "scalus": "not-implemented",
-      "ccl-java+aiken": "passed",
-      "ccl-java+scalus": "not-implemented",
-      "meshjs+aiken": "passed",
-      "meshjs+scalus": "not-implemented",
-      "evolutionsdk+aiken": "passed",
-      "evolutionsdk+scalus": "not-implemented",
-      "pycardano+aiken": "passed",
-      "pycardano+scalus": "not-implemented"
-    }
-  ],
+  "useCases": [],
   "versions": {
     "current": {
       "aiken-compiler": "v1.1.22",
@@ -353,21 +105,23 @@
       "pycardano": "0.19.2"
     },
     "latest": {
-      "aiken-compiler": "v1.1.23",
-      "aiken-lang/stdlib": "v3.1.0",
+      "aiken-compiler": "v1.1.24",
+      "aiken-lang/stdlib": "v4.0.0",
       "sidan-lab/vodka": "0.1.23",
-      "@meshsdk/core": "1.9.1",
-      "@meshsdk/core-csl": "1.9.1",
-      "@meshsdk/common": "1.9.1",
+      "@meshsdk/core": "2.0.1",
+      "@meshsdk/core-csl": "1.9.2",
+      "@meshsdk/common": "2.0.1",
       "@evolution-sdk/lucid": "2.0.1",
-      "cardano-client-lib": "0.8.0-pre4",
+      "cardano-client-lib": "0.8.0-pre8",
       "pycardano": "0.19.2"
     },
     "outdated": [
       "aiken-compiler",
+      "aiken-lang/stdlib",
       "@meshsdk/core",
       "@meshsdk/core-csl",
-      "@meshsdk/common"
+      "@meshsdk/common",
+      "cardano-client-lib"
     ]
   }
 }
